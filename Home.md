@@ -93,7 +93,12 @@ bullet spawn point
 create bullet
 
 
+mouse position
 
+direction of shoot
+{use Pythagoras theorem to get the angle of the mouse compared to the ship/player
+
+need 4 diferent func for each quadrant in i.e mouse y pos greater than player ypos ...}
 
 
 
