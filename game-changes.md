@@ -1,0 +1,1 @@
+the player cant spin or it will screw with the velocity
