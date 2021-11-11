@@ -68,6 +68,16 @@ enemy/asteroid
 
 
 bullet
+var bXpos = player;
+
+    var bYpos = player;
+
+    var bXspeed = * by angle var;
+
+    var bYspeed = * by angle var;
+
+    const B_SIZE = smal;
+     
 
 
 functions:
